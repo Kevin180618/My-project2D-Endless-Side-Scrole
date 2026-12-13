@@ -68,6 +68,7 @@ public class PlayerHazardDetector : MonoBehaviour
             return;
 
         isDead = true;
+        GetComponent<PlayerController>().StopControl();
         gameManager.EndRun(cause);
     }
 

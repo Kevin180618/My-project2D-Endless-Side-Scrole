@@ -659,10 +659,16 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 282028511934483462, guid: 0da655e98134cbf43b76eb6954ff5e19, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1939740958}
+    - targetCorrespondingSourceObject: {fileID: 282028511934483462, guid: 0da655e98134cbf43b76eb6954ff5e19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1725356214}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7210266642694316434, guid: 0da655e98134cbf43b76eb6954ff5e19, type: 3}
       insertIndex: -1
       addedObject: {fileID: 324035204}
+    - targetCorrespondingSourceObject: {fileID: 7210266642694316434, guid: 0da655e98134cbf43b76eb6954ff5e19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 324035205}
   m_SourcePrefab: {fileID: 100100000, guid: 0da655e98134cbf43b76eb6954ff5e19, type: 3}
 --- !u!114 &324035201 stripped
 MonoBehaviour:
@@ -712,6 +718,20 @@ MonoBehaviour:
   powerBadgeText: {fileID: 1840409311}
   cooldownOverlay: {fileID: 1946506408}
   cooldownText: {fileID: 120230827}
+--- !u!114 &324035205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324035203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf760c042807647459d85000d1bc983e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FpsDisplay
+  fpsText: {fileID: 1725356215}
+  updateInterval: 0.5
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1689,6 +1709,85 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EndlessRunner.Pickups.PickupSpawner
   settings: {fileID: 11400000, guid: 95dfc34aaa717564d8bb26b915b57178, type: 2}
   target: {fileID: 550263100}
+--- !u!1 &1725356213
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1725356214}
+  - component: {fileID: 1725356216}
+  - component: {fileID: 1725356215}
+  m_Layer: 0
+  m_Name: FPS
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1725356214
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725356213}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 324035202}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 40, y: -175}
+  m_SizeDelta: {x: 300, y: 100}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &1725356215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725356213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.9811321, g: 0.9811321, b: 0.9811321, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_FontSize: 52
+    m_FontStyle: 1
+    m_BestFit: 0
+    m_MinSize: 10
+    m_MaxSize: 52
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: New Text
+--- !u!222 &1725356216
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725356213}
+  m_CullTransparentMesh: 1
 --- !u!1 &1840409310
 GameObject:
   m_ObjectHideFlags: 0
@@ -1846,7 +1945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 955f99977bb10bb40a97bab3b8e5b0ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EndlessRunner.Game.GameHaptics
-  coinHaptic: 4
+  coinHaptic: 0
   coinCooldown: 0.08
   obstacleHitHaptic: 6
   pitfallHaptic: 3

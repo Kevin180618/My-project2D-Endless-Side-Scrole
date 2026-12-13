@@ -14,7 +14,6 @@ public class PlayerAnimator : MonoBehaviour
     public float maxRunPlaybackSpeed = 1.8f;
 
     private string currentState;
-    private bool deathFinished;
 
     void Update()
     {
@@ -56,19 +55,8 @@ public class PlayerAnimator : MonoBehaviour
 
     void PlayDeath()
     {
-        if (deathFinished)
-            return;
-
         animator.speed = 1f;
         ChangeState("Death");
-
-        AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
-        if (stateInfo.IsName("Death") && stateInfo.normalizedTime >= 1f)
-        {
-            animator.Play("Death", 0, 0.999f);
-            animator.speed = 0f;
-            deathFinished = true;
-        }
     }
 
     void ChangeState(string newState)

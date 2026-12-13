@@ -15,6 +15,7 @@ public class PlayerController : MonoBehaviour
 
     [HideInInspector] public bool isGrounded;
     [HideInInspector] public bool isSliding;
+    private bool isStopped;
 
     private Rigidbody2D body;
     private CapsuleCollider2D capsule;
@@ -51,10 +52,22 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public void StopControl()
+    {
+        isStopped = true;
+    }
     void FixedUpdate()
     {
         isGrounded = touchingGround && body.linearVelocity.y <= 0.01f;
         touchingGround = false;
+
+        if (isStopped)
+        {
+            if (isGrounded)
+                body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+
+            return;
+        }
 
         if (isGrounded)
             coyoteTimer = coyoteTime;

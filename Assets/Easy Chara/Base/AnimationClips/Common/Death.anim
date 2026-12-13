@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Death
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -973,8 +973,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -999,8 +998,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
   m_PositionCurves:
   - curve:
       serializedVersion: 2
@@ -1826,8 +1824,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1852,8 +1849,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
   m_ScaleCurves:
   - curve:
       serializedVersion: 2
@@ -2616,8 +2612,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -2642,8 +2637,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
   m_FloatCurves:
   - serializedVersion: 2
     curve:
@@ -2839,8 +2833,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -2861,8 +2854,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -2883,6 +2875,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1078026124
       attribute: 1
@@ -2892,6 +2885,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3771483782
       attribute: 1
@@ -2901,6 +2895,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1571690188
       attribute: 1
@@ -2910,6 +2905,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3765968405
       attribute: 1
@@ -2919,6 +2915,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3603999304
       attribute: 1
@@ -2928,6 +2925,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3009525308
       attribute: 1
@@ -2937,6 +2935,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1770341762
       attribute: 1
@@ -2946,6 +2945,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 160091300
       attribute: 1
@@ -2955,6 +2955,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1383746171
       attribute: 1
@@ -2964,6 +2965,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3123212581
       attribute: 4
@@ -2973,6 +2975,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1078026124
       attribute: 4
@@ -2982,6 +2985,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3771483782
       attribute: 4
@@ -2991,6 +2995,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1571690188
       attribute: 4
@@ -3000,6 +3005,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3765968405
       attribute: 4
@@ -3009,6 +3015,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3386401539
       attribute: 4
@@ -3018,6 +3025,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3603999304
       attribute: 4
@@ -3027,6 +3035,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 342197732
       attribute: 4
@@ -3036,6 +3045,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3841824374
       attribute: 4
@@ -3045,6 +3055,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1770341762
       attribute: 4
@@ -3054,6 +3065,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 160091300
       attribute: 4
@@ -3063,6 +3075,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3830042341
       attribute: 4
@@ -3072,6 +3085,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1383746171
       attribute: 4
@@ -3081,6 +3095,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3123212581
       attribute: 3
@@ -3090,6 +3105,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3009525308
       attribute: 3
@@ -3099,6 +3115,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1443876837
       attribute: 2086281974
@@ -3108,6 +3125,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1155937588
       attribute: 2086281974
@@ -3117,6 +3135,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1422915683
       attribute: 2086281974
@@ -3126,6 +3145,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1850636298
       attribute: 2086281974
@@ -3135,6 +3155,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 229900212
       attribute: 2086281974
@@ -3144,6 +3165,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3905232141
       attribute: 2086281974
@@ -3153,6 +3175,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 4013601877
       attribute: 2086281974
@@ -3162,6 +3185,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3386401539
       attribute: 1
@@ -3171,6 +3195,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 342197732
       attribute: 1
@@ -3180,6 +3205,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3841824374
       attribute: 1
@@ -3189,6 +3215,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3830042341
       attribute: 1
@@ -3198,6 +3225,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3905232141
       attribute: 1
@@ -3207,6 +3235,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 4013601877
       attribute: 1
@@ -3216,6 +3245,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3009525308
       attribute: 4
@@ -3225,6 +3255,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3905232141
       attribute: 4
@@ -3234,6 +3265,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 4013601877
       attribute: 4
@@ -3243,6 +3275,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1078026124
       attribute: 3
@@ -3252,6 +3285,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3771483782
       attribute: 3
@@ -3261,6 +3295,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1571690188
       attribute: 3
@@ -3270,6 +3305,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3765968405
       attribute: 3
@@ -3279,6 +3315,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3386401539
       attribute: 3
@@ -3288,6 +3325,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3603999304
       attribute: 3
@@ -3297,6 +3335,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 342197732
       attribute: 3
@@ -3306,6 +3345,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3841824374
       attribute: 3
@@ -3315,6 +3355,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1770341762
       attribute: 3
@@ -3324,6 +3365,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 160091300
       attribute: 3
@@ -3333,6 +3375,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3830042341
       attribute: 3
@@ -3342,6 +3385,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1383746171
       attribute: 3
@@ -3351,6 +3395,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3905232141
       attribute: 3
@@ -3360,6 +3405,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 4013601877
       attribute: 3
@@ -3369,6 +3415,7 @@ AnimationClip:
       isPPtrCurve: 0
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping: []
   m_AnimationClipSettings:
     serializedVersion: 2
@@ -3380,7 +3427,7 @@ AnimationClip:
     m_Level: 0
     m_CycleOffset: 0
     m_HasAdditiveReferencePose: 0
-    m_LoopTime: 1
+    m_LoopTime: 0
     m_LoopBlend: 0
     m_LoopBlendOrientation: 0
     m_LoopBlendPositionY: 0
@@ -11550,8 +11597,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.x
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11581,8 +11627,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.y
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11612,8 +11657,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.z
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11643,8 +11687,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.x
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11674,8 +11717,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.y
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11705,8 +11747,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.z
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11736,8 +11777,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.x
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11767,8 +11807,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.y
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11798,8 +11837,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.z
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11829,8 +11867,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.x
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11860,8 +11897,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.y
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11891,8 +11927,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.z
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -11922,8 +11957,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.x
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -11953,8 +11987,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.y
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -11984,8 +12017,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.z
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -12015,8 +12047,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.x
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12046,8 +12077,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.y
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12077,8 +12107,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.z
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12099,8 +12128,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -12121,8 +12149,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -12567,8 +12594,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.z
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12580,8 +12606,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.y
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12593,8 +12618,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.x
-    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/LArm/Rig1_LArm/Rig2_LArm/LHand/Rig1_LHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12678,8 +12702,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.x
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12691,8 +12714,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.y
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -12704,8 +12726,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.z
-    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon
-      Slot
+    path: Body/Rig1_Body/Rig2_Body/RArm/Rig1_RArm/Rig2_RArm/RHand/Rig1_RHand_Open/Weapon Slot
     classID: 4
     script: {fileID: 0}
     flags: 0
