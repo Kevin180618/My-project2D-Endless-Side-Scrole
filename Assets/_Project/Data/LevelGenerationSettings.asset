@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c35c66673f9cf47478cbbf6f568802fc, type: 3}
+  m_Name: LevelGenerationSettings
+  m_EditorClassIdentifier: Assembly-CSharp::EndlessRunner.Level.LevelGenerationSettings
+  startChunk: {fileID: 4089345013719469474, guid: 26a15e1a55c541e4fbc64a1969512b64, type: 3}
+  chunkOptions:
+  - prefab: {fileID: 6196951813293832977, guid: 6964830959b55e04da27999fd28b5343, type: 3}
+    weight: 2
+    unlockDistance: 0
+  - prefab: {fileID: 2060706568692408513, guid: 06d7cb920a2c46d42a796835b99bb011, type: 3}
+    weight: 2
+    unlockDistance: 0
+  - prefab: {fileID: 7958329183621443083, guid: 5f3347ab12d4d9d4490c8f41d045a8a9, type: 3}
+    weight: 1
+    unlockDistance: 0
+  - prefab: {fileID: 1039770039860263796, guid: a1c7088bb2206f3438bbce4cb69d4e12, type: 3}
+    weight: 3
+    unlockDistance: 0
+  - prefab: {fileID: 6733312875721552213, guid: 2d75ad97e2df1ef4abdd991518a32578, type: 3}
+    weight: 3
+    unlockDistance: 0
+  - prefab: {fileID: 6221209497318533409, guid: 29dbff9dd5d295e429faf4e9649fa583, type: 3}
+    weight: 3
+    unlockDistance: 0
+  - prefab: {fileID: 5385124783237511369, guid: ed13a38eb59796442b00066a7fe7097d, type: 3}
+    weight: 3
+    unlockDistance: 30
+  - prefab: {fileID: 4114536636512852398, guid: 63f10db57ddb0e24d9970d9b8e30f785, type: 3}
+    weight: 2
+    unlockDistance: 50
+  - prefab: {fileID: 6471985293496854, guid: c24929d5e745e0e40bc227257683797c, type: 3}
+    weight: 2
+    unlockDistance: 80
+  - prefab: {fileID: 376954711944999302, guid: c9d259429b77f0c4f87b1bd7cbcd5a61, type: 3}
+    weight: 2
+    unlockDistance: 120
+  safeStartDistance: 20
+  spawnAheadDistance: 35
+  despawnBehindDistance: 20
+  groundY: 0

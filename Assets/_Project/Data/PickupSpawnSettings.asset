@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb57374dc3167b446bc734da4a9df1b3, type: 3}
+  m_Name: PickupSpawnSettings
+  m_EditorClassIdentifier: Assembly-CSharp::EndlessRunner.Pickups.PickupSpawnSettings
+  coinPrefab: {fileID: 3296683872650998019, guid: fd1b8b8abff7d3449b0ef116b7587fa3, type: 3}
+  shieldPrefab: {fileID: 8028117093359166995, guid: 7d906abb61f7e4641b6bffe309a13936, type: 3}
+  coinRowChance: 0.75
+  coinSpacing: 1.2
+  minCoinsPerRow: 3
+  maxCoinsPerRow: 7
+  coinHeights:
+  - 0.8
+  - 2.6
+  clearanceRadius: 0.45
+  powerChancePerChunk: 0.1
+  powerUnlockDistance: 60
+  minDistanceBetweenPowers: 80
+  powerHeight: 1.2
+  despawnBehindDistance: 20
